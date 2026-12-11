@@ -14,7 +14,7 @@ def insertionSort(array):
         current_value = array[i]
         
         j = i # define index
-        while j > 0 and current_value < array[i-1]:
+        while j > 0 and current_value < array[j-1]:
             array[j] = array[j-1]
             j -= 1
         array[j] = current_value
